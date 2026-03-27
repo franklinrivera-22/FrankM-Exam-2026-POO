@@ -1,0 +1,26 @@
+info:
+  name: Empleados
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:5149/api/empleados
+  body:
+    type: json
+    data: |2-
+       "nombre": null,
+        "apellido": null,
+        "documento": null,
+        "fechaContratacion": "",
+        "departamento": null,
+        "puestoTrabajo": null,
+        "salarioBase": 1,
+        "activo": true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
